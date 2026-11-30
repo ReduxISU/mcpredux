@@ -19,5 +19,5 @@ concurrency:
 
 jobs:
   build-test:
-    uses: ReduxISU/Redux_Build_System/.github/workflows/ci.yml@main
+    uses: ReduxISU/Redux_Build_System/.github/workflows/ci.yml@feat/14-audit-base-vs-head
     secrets: inherit
