@@ -26,6 +26,7 @@ requires-python = ">=3.11"
 # land as a PR somebody reads.
 dependencies = [
     "mcp>=2.2.0,<3",
+    "sqlparse==0.4.3",  # TRIAL ONLY: known-vulnerable, to exercise rbs PR 15
     "httpx>=0.28.1,<1",
     "uvicorn>=0.31.1,<1",
     # Arrives via mcp, but server.py imports it directly for the /health route's
