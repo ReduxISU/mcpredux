@@ -45,7 +45,6 @@ dev = [
     # scopes reject at teardown.
     "anyio>=4",
     # The quality gates `rbs ci` runs (audit / format-check / lint); see rbs.toml.
-    "pip-audit",
     "black",
     "ruff",
 ]
